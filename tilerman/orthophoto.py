@@ -15,7 +15,6 @@ import time
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Iterator
-
 import numpy as np
 import rasterio
 from rasterio.enums import MaskFlags
@@ -320,9 +319,6 @@ def preview_grid(cfg: Config) -> dict:
                     resolution=src.res, bounds=tuple(src.bounds))
 
 
-from pathlib import Path
-import numpy as np
-import rasterio
 
 def compare_rasters(original, merged):
     with rasterio.open(original) as a, rasterio.open(merged) as b:
