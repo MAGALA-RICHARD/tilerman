@@ -393,6 +393,6 @@ if __name__  == "__main__":
     xp = tile_raster_by_distance(ortho, distance_dst, 20, 20, overlap=0)
     mrg_distance_raster = merge_raster_tiles(xp, distance_dst / 'merged_overlap0.tif')
     compare_rasters(ortho, mrg_distance_raster)
-    pxi = tile_raster_by_pixels(ortho, pixel_dst)
+    pxi = tile_raster_by_pixels(ortho, pixel_dst, 256, 256, overlap =0)
     mrg_pixel_raster = merge_raster_tiles(pxi, pixel_dst/'merged.tif')
     compare_rasters(ortho, mrg_pixel_raster)
