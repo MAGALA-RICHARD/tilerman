@@ -335,8 +335,7 @@ def compare_rasters(original, merged):
             ("Nodata", a.nodata, b.nodata),
             ("Descriptions", a.descriptions, b.descriptions),
             ("Band metadata", [a.tags(i) for i in a.indexes], [b.tags(i) for i in b.indexes]),
-            ("Dataset metadata", a.tags(), b.tags())
-        ]:
+            ("Dataset metadata", a.tags(), b.tags())]:
             print(f"{name}: {'MATCH' if x == y else 'DIFFERENT'} | Original={x} | Merged={y}")
 
         if (a.count, a.height, a.width) != (b.count, b.height, b.width):
